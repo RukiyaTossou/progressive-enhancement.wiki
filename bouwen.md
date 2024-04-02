@@ -12,3 +12,21 @@ De carrousel bestaat uit een section. De quotes hebben allemaal een article en z
 		</section>
 
 ```
+
+Veelgestelde vragen
+
+```
+<section>
+		<article>
+			<h2>Wat is frontend development?</h2>
+			<div class="content-answer">
+				<p>
+					Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. 
+					Deze frontend talen leer je bij ons, je hebt dus geen voorkennis nodig.
+				</p>
+				
+			</div>
+		</article>
+		
+			
+```
